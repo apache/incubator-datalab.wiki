@@ -90,7 +90,7 @@
 |13.7    | - Ability  to adjust total cost limitation (for all users) and per  particular user                           | yes | yes | yes | yes | n/a |
 |  13.8  | - ABility to see and export billing data for all users                                                        | yes | yes | yes | yes | n/a |
 |  13.9  | - Ability  to monitor ssn load                                                                                | yes | yes | yes | yes | yes |
-| 14 | **Notebook templates that support cloning repository/merging/pulling/pushing), ungit**                            |     |     |     |     |     |
+| **14** | **Notebook templates that support cloning repository/merging/pulling/pushing), ungit**                            |     |     |     |     |     |
 | 14.1   | - Jupyter notebook template                                                                                   | yes | yes | yes | yes | yes |
 |  14.2  | - RStudio notebook template                                                                                   | yes | yes | yes | yes | yes |
 |  14.3  | - Apache Zeppelin notebook template                                                                           | no  | no  | no  | no  | no  |
@@ -99,6 +99,6 @@
 | 14.6 | - Jupyter with TensorFlow notebook template                                                                   | yes | yes | yes | no  | yes |
 | **15** | **Data Storage**                                             |         |         |         |         |         |
 | 15.1 | - Ability to read/write from/to shared or personal bucket | yes, S3 | yes, S3 | yes, blob storage, data lake | yes, blob storage, data lake | yes, blob storage, data lake |
-| 16 | **Billing Report**                                           |         |         |         |         |         |
+| **16** | **Billing Report**                                           |         |         |         |         |         |
 |  16.1 | - Ability to see and export billing Data                  | yes     | yes     | yes     | yes     | n/a  |
 
