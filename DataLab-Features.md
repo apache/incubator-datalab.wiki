@@ -102,5 +102,5 @@
 | **16** | **Billing Report**                                           |         |         |         |         |         |
 |  16.1 | - Ability to see and export billing Data                  | yes     | yes     | yes     | yes     | n/a  |
 | **17** | **Audit Report**                                           |         |         |         |         |         |
-|  16.1 | - Ability to see all users action on DataLab UI                  | yes     | yes     | yes     | yes     | yes  |
+|  17.1 | - Ability to see all users action on DataLab UI                  | yes     | yes     | yes     | yes     | yes  |
 
