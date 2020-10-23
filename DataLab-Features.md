@@ -101,4 +101,6 @@
 | 15.1 | - Ability to read/write from/to shared or personal bucket | yes, S3 | yes, S3 | yes, blob storage, data lake | yes, blob storage, data lake | yes, blob storage, data lake |
 | **16** | **Billing Report**                                           |         |         |         |         |         |
 |  16.1 | - Ability to see and export billing Data                  | yes     | yes     | yes     | yes     | n/a  |
+| **17** | **Audit Report**                                           |         |         |         |         |         |
+|  16.1 | - Ability to see all users action on DataLab UI                  | yes     | yes     | yes     | yes     | yes  |
 
