@@ -1,12 +1,12 @@
-### DLab Feature Mapping
+### DataLab Feature Mapping
 
 | #   |  Features  | AWS [Debian] |AWS [RedHat]  | Azure [Debian] | Azure [RedHat]  | GCP [Debian]|
 |-----:|----------------------------------------------------------------------------------------------|:----------:|:----------:|:--------:|:--------:|:---------------:|
-| **1** | **DLab installation**                                                                           |          |          |        |        |               |
-|  1.1  | - Support of installing DLab into one VPC                                                    | yes      | yes      | yes    | yes    | yes           |
-| 1.2    | - Support of installing DLab into two VPCs                                                   | yes      | yes      | n/a    | n/a    | n/a           |
-| 1.3    | - DLab installation via public IP                                                            | yes      | yes      | yes    | yes    | yes           |
-| 1.4    | - DLab installation via private IP                                                           | yes      | yes      | yes    | yes    | n/a           |
+| **1** | **DataLab installation**                                                                           |          |          |        |        |               |
+|  1.1  | - Support of installing DataLab into one VPC                                                    | yes      | yes      | yes    | yes    | yes           |
+| 1.2    | - Support of installing DataLab into two VPCs                                                   | yes      | yes      | n/a    | n/a    | n/a           |
+| 1.3    | - DataLab installation via public IP                                                            | yes      | yes      | yes    | yes    | yes           |
+| 1.4    | - DataLab installation via private IP                                                           | yes      | yes      | yes    | yes    | n/a           |
 | **2**   | **Login/Logout**                                                                               |          |          |        |        |               |
 |  2.1   | - Login with LDAP                                                                            | yes      | yes      | yes    | yes    | yes           |
 | 2.2    | - Login with OAuth2 authentication and authorization                                         | n/a      | n/a      | yes    | yes    | n/a           |
@@ -48,7 +48,7 @@
 |   7.3  | - Terminate                                                                                  | yes      | yes      | yes    | yes    | yes           |
 |  7.4   | - Ability to deploy Spark Standalone using Notebook's images                                 | yes      | yes      | yes    | yes    | n/a           |
 |   7.5  | - Ability to tune Spark Standalone parameters from web UI on instance creation step          | yes      | yes      | yes    | yes    | yes           |
-|  7.6   | - Ability to reconfiguration already existing Spark Standalone from DLab Web UI              | yes      | yes      | yes    | yes    | yes           |
+|  7.6   | - Ability to reconfiguration already existing Spark Standalone from DataLab Web UI              | yes      | yes      | yes    | yes    | yes           |
 |   7.7  | - Abilit to access Spark Standalone job tracker URL from Web UI (via reverse proxy)          | yes      | yes      | n/a    | n/a    | n/a           |
 | **8** | **Notebook templates that support Cloud provider Data Engines as computational resource**        |          |          |        |        |               |
 | 8.1    | - Jupyter notebook template                                                                  | yes, EMR | yes, EMR | no     | no     | yes, Dataproc |
