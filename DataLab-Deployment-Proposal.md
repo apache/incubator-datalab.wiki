@@ -45,7 +45,7 @@ In general it should be python script which should build cloud infrastructure wi
 
 | Pros                               | Cons                          |
 |------------------------------------|-------------------------------|
-| One script for deployment          | Takes more time to implement  |
+| Deployment script as PyPi lib      | Takes more time to implement  |
 | Always workable version            |                               |
 
 ## 3. Based on Terraform and Docker images
