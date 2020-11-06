@@ -1,6 +1,6 @@
 This is proposal of 3 different options for DataLab deployment.
 
-## 1. Based on current deployment method
+## 1. Based on Python scripts (current deployment)
 
 ### Current deployment
 Prerequisites:
