@@ -12,12 +12,12 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ## CONTENTS
 -----------
 
-[Code](##Code)
+[Code](##code)
 
-[Licenses and Copyright](##Licenses_and_Copyright)
+[Licenses and Copyright](##Licenses_and_copyright)
 
 -----------
-## Code <a name="Code"></a>
+## Code <a name="code"></a>
 ### CD10
 ```The project produces Open Source software, for distribution to the public at no charge.```
 
@@ -77,3 +77,5 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 **Yes.**
 * All files in the source repository have appropriate headers.
 * Software Grant Agreements for the initial donations and Corporate CLAs have been filed.
+
+## Licenses and Copyright <a name="Licenses_and_copyright"></a>
