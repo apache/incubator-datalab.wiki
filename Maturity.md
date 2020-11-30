@@ -14,7 +14,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 
 [Code](##Code)
 
-[Licenses and Copyright](##Licenses and Copyright)
+[Licenses and Copyright](##Licenses_and_Copyright)
 
 -----------
 ## Code <a name="Code"></a>
@@ -74,6 +74,6 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### LC50
 ```The copyright ownership of everything that the project produces is clearly defined and documented.```
 
-**Yes.***
+**Yes.**
 * All files in the source repository have appropriate headers.
 * Software Grant Agreements for the initial donations and Corporate CLAs have been filed.
