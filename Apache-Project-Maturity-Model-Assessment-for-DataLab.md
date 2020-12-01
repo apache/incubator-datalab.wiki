@@ -1,15 +1,9 @@
 ## Overview
 
-This is an assessment of the DataLab podling’s maturity, meant to help inform the decision (of the mentors, community, Incubator PMC and ASF Board of Directors) to graduate it as a top-level Apache project.
+This is an assessment of the DataLab podling’s maturity, meant to help inform the decision (of the mentors, community, Incubator PMC and ASF Board of Directors) to graduate it as a top-level Apache project. It is based on the ASF project maturity model at https://community.apache.org/apache-way/apache-project-maturity-model.html.
 
 ## Status of this document
 All open items are updated with the latest status.
-
-It is based on the ASF project maturity model at https://community.apache.org/apache-way/apache-project-maturity-model.html.
-
------------
-## Status of this document
-
 
 ------------
 ## CONTENTS
@@ -17,7 +11,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 
 [Code](#code)
 
-[Licenses and Copyright](#Licenses_and_copyright)
+[Licenses and Copyright](#licenses_and_copyright)
 
 [Releases](#releases)
 
@@ -62,7 +56,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 * Third party contributions are accepted in accordance with the Apache Third-Party Licensing Policy only.
 
 ----------------------------------
-## Licenses and Copyright <a name="Licenses and Copyright"></a>
+## Licenses and Copyright <a name="licenses_and_copyright"></a>
 ### LC10
 ```The code is released under the Apache License, version 2.0.```
 
