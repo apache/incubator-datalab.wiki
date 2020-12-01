@@ -1,9 +1,9 @@
 ## Overview
 
+This is an assessment of the DataLab podling’s maturity, meant to help inform the decision (of the mentors, community, Incubator PMC and ASF Board of Directors) to graduate it as a top-level Apache project.
+
 ## Status of this document
 All open items are updated with the latest status.
-
-This is an assessment of the DataLab podling’s maturity, meant to help inform the decision (of the mentors, community, Incubator PMC and ASF Board of Directors) to graduate it as a top-level Apache project.
 
 It is based on the ASF project maturity model at https://community.apache.org/apache-way/apache-project-maturity-model.html.
 
