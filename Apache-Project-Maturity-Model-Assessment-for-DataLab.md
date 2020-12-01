@@ -96,7 +96,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### RE20
 ```Releases are approved by the project's PMC (see CS10), in order to make them an act of the Foundation.```
 
-**Yes.*** All incubating releases have been approved by the DataSketches community, PPMC, and the IPMC, all with at least 3 IPMC votes.
+**Yes.** All incubating releases have been approved by the DataSketches community, PPMC, and the IPMC, all with at least 3 IPMC votes.
 
 ### RE30
 ```Releases are signed and/or distributed along with digests that can be reliably used to validate the downloaded archives.```
@@ -106,12 +106,12 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### RE40
 ```Convenience binaries can be distributed alongside source code but they are not Apache Releases -- they are just a convenience provided with no guarantee.```
 
-***Yes.*** Convenience binaries are distributed via GitHub Repository and via [dist.apache.org](https://dist.apache.org/repos/dist) at the same time. 
+**Yes.** Convenience binaries are distributed via GitHub Repository and via [dist.apache.org](https://dist.apache.org/repos/dist) at the same time. 
 
 ### RE50
 ```The release process is documented and repeatable to the extent that someone new to the project is able to independently generate the complete set of artifacts required for a release.```
 
-**Yes.*** 
+**Yes.** 
 * All GitHub users have access to [detailed release script](https://github.com/apache/incubator-datalab/blob/master/README.md).
 * As of December 1, 2020, we have successfully completed 4 Apache releases since the start of our incubation.
 
@@ -125,7 +125,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### QU20
 ```The project puts a very high priority on producing secure software.```
 
-**Yes.*** Security issues are treated with the highest priority, according to the CVE/Security Advisory procedure.
+**Yes.** Security issues are treated with the highest priority, according to the CVE/Security Advisory procedure.
 
 ### QU30
 ```The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them.```
@@ -162,7 +162,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### CO40
 ```The community strives to be meritocratic and over time aims to give more rights and responsibilities to contributors who add value to the project.```
 
-**Yes.*** Based on meritocracy we've elected 8 committers and 2 PPMC members during incubation.
+**Yes.** Based on meritocracy we've elected 8 committers and 2 PPMC members during incubation.
 
 ### CO50
 ```The way in which contributors can be granted more rights such as commit access or decision power is clearly documented and is the same for all contributors.```
