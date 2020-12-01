@@ -74,9 +74,9 @@ All open items are updated with the latest status.
 **Yes.** All mandatory dependencies are available as open source software.
 
 ### LC40
-```Committers are bound by an Individual Contributor Agreement (the ["Apache ICLA"](http://apache.org/licenses/icla.pdf)) that defines which code they are allowed to commit and how they need to identify code that is not their own.```
+```Committers are bound by an Individual Contributor Agreement (the "Apache ICLA") that defines which code they are allowed to commit and how they need to identify code that is not their own.```
 
-**Yes.** The project uses a repository managed by Apache (GitHub). So write access requires an Apache account, which requires an ICLA on file.
+**Yes.** The project uses a repository managed by Apache under GitHub. So write access requires an Apache account, which requires an ICLA on file.
 
 ### LC50
 ```The copyright ownership of everything that the project produces is clearly defined and documented.```
@@ -90,12 +90,12 @@ All open items are updated with the latest status.
 ### RE10
 ```Releases consist of source code, distributed using standard and open archive formats that are expected to stay readable in the long term.```
 
-**Yes.** [Source releases](https://dist.apache.org/repos/dist/dev/incubator/datalab/) are distributed via [Apache Download Mirrors](http://ws.apache.org/mirrors.cgi) and linked from the website [download](https://datalab.incubator.apache.org/#) page.
+**Yes.** [Source releases](https://dist.apache.org/repos/dist/dev/incubator/datalab/) are distributed via [Apache Download Mirrors](http://ws.apache.org/mirrors.cgi) and linked from the website [download](https://datalab.incubator.apache.org/#download) page.
 
 ### RE20
 ```Releases are approved by the project's PMC (see CS10), in order to make them an act of the Foundation.```
 
-**Yes.** All incubating releases have been approved by the DataSketches community, PPMC, and the IPMC, all with at least 3 IPMC votes.
+**Yes.** All incubating releases have been approved by the DataLab community, PPMC, and the IPMC, all with at least 3 IPMC votes.
 
 ### RE30
 ```Releases are signed and/or distributed along with digests that can be reliably used to validate the downloaded archives.```
@@ -103,7 +103,7 @@ All open items are updated with the latest status.
 **Yes.** All releases are signed, and [key file](https://dist.apache.org/repos/dist/release/incubator/datalab/KEYS) are provided on [dist.apache.org](https://dist.apache.org/repos/dist/).
 
 ### RE40
-```Convenience binaries can be distributed alongside source code but they are not Apache Releases -- they are just a convenience provided with no guarantee.```
+```Convenience binaries can be distributed alongside source code but they are not Apache Releases - they are just a convenience provided with no guarantee.```
 
 **Yes.** Convenience binaries are distributed via GitHub Repository and via [dist.apache.org](https://dist.apache.org/repos/dist) at the same time. 
 
@@ -129,7 +129,7 @@ All open items are updated with the latest status.
 ### QU30
 ```The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them.```
 
-**Yes.** ^
+**Yes.** See <font color="red"> LINK SHOULD BE ADDED </font>
 
 ### QU40
 ```The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features.```
