@@ -206,7 +206,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### CS40
 ```In Apache projects, vetoes are only valid for code commits and are justified by a technical explanation, as per the Apache voting rules defined in CS30.```
 
- **Yes.** We have had "-1" votes from  Mentor and IPMC members on a code release. The issues were fixed and resubmitted. We support this policy.
+ **Yes.** We have had "-1" votes from  Mentor and IPMC member on a code release. The issues were fixed and resubmitted. We support this policy.
 
 ### CS50
 ```All "important" discussions happen asynchronously in written form on the project's main communications channel. Offline, face-to-face or private discussions that affect the project are also documented on that channel.```
@@ -215,3 +215,12 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 
 -----------
 # Independence <a name="independence"></a>
+### IN10
+```The project is independent from any corporate or organizational influence.```
+
+**Yes.*** Our project has committers and contributors from EPAM Systems, Newfire Global Partners, Grid Dynamics, OFM Cap, and other researchers and engineers.
+
+### IN20
+```Contributors act as themselves as opposed to representatives of a corporation or organization.```
+
+**Yes.** The committers and contributors act on their own initiative without representing a corporation or organization.
