@@ -7,7 +7,6 @@ All open items are updated with the latest status.
 
 ------------
 ## CONTENTS
------------
 
 [Code](#code)
 
@@ -33,7 +32,7 @@ All open items are updated with the latest status.
 ### CD20
 ```The project's code is easily discoverable and publicly accessible.```
 
-**Yes**. Visit [download](https://datalab.incubator.apache.org/#) in our [website](https://datalab.incubator.apache.org). On top of that available in [GitHub](https://github.com/apache?q=datalab&type=&language=).
+**Yes**. Visit [download](https://datalab.incubator.apache.org/#download) in our [website](https://datalab.incubator.apache.org). On top of that it's available in [GitHub](https://github.com/apache?q=datalab&type=&language=).
 
 ### CD30
 ```The code can be built in a reproducible way using widely available standard tools.```
@@ -67,7 +66,7 @@ All open items are updated with the latest status.
 ### LC20
 ```Libraries that are mandatory dependencies of the project's code do not create more restrictions than the Apache License does.```
 
-**Yes.** The list of mandatory dependencies have been reviewed to contain approved licenses only. 
+**Yes.** The list of mandatory dependencies has been reviewed to contain approved licenses only. 
 
 ### LC30
 ```The libraries mentioned in LC20 are available as Open Source software.```
@@ -75,7 +74,7 @@ All open items are updated with the latest status.
 **Yes.** All mandatory dependencies are available as open source software.
 
 ### LC40
-```Committers are bound by an Individual Contributor Agreement (the ["Apache ICLA"](http://apache.org/licenses/icla.pdf)) that defines which code they are allowed to commit and how they need to identify code that is not their own.```
+```Committers are bound by an Individual Contributor Agreement the ["Apache ICLA"](http://apache.org/licenses/icla.pdf) that defines which code they are allowed to commit and how they need to identify code that is not their own.```
 
 **Yes.** The project uses a repository managed by Apache (GitHub). So write access requires an Apache account, which requires an ICLA on file.
 
