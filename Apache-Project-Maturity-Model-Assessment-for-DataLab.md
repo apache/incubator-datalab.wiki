@@ -129,7 +129,7 @@ All open items are updated with the latest status.
 ### QU30
 ```The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them.```
 
-**Yes.** See <font color="red"> LINK SHOULD BE ADDED </font>
+**Yes.** See **LINK SHOULD BE ADDED**.
 
 ### QU40
 ```The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features.```
@@ -139,7 +139,7 @@ All open items are updated with the latest status.
 ### QU50
 ```The project strives to respond to documented bug reports in a timely manner.```
 
-**Yes.** We respond ASAP to issue reports. So as a result we've received superb feedback from our users concerning our fast reply.
+**Yes.** We respond ASAP to issue reports. So as a result we've received superb feedback from our data-scientist users concerning our fast reply.
 
 ----------------------------------
 ## Community <a name="community"></a>
@@ -151,12 +151,12 @@ All open items are updated with the latest status.
 ### CO20
 ```The community welcomes contributions from anyone who acts in good faith and in a respectful manner and adds value to the project.```
 
-**Yes.** See ^
+**Yes.** See **LINK SHOULD BE ADDED**.
 
 ### CO30
 ```Contributions include not only source code, but also documentation, constructive bug reports, constructive discussions, marketing and generally anything that adds value to the project.```
 
-**Yes.** See ^
+**Yes.** See **LINK SHOULD BE ADDED**.
 
 ### CO40
 ```The community strives to be meritocratic and over time aims to give more rights and responsibilities to contributors who add value to the project.```
@@ -166,23 +166,22 @@ All open items are updated with the latest status.
 ### CO50
 ```The way in which contributors can be granted more rights such as commit access or decision power is clearly documented and is the same for all contributors.```
 
-**Yes.** See ^
+**Yes.** See **LINK SHOULD BE ADDED**.
 
 ### CO60
 ```The community operates based on consensus of its members (see CS10) who have decision power. Dictators, benevolent or not, are not welcome in Apache projects.```
 
-**Yes.** We've worked to build consensus.
+**Yes.** We've been working to build consensus.
 
 ### CO70
 ```The project strives to answer user questions in a timely manner.```
 
-**Yes.** in general we answer as soon as possible. For communication users use diverse channels, see ^
+**Yes.** In general we answer as soon as possible. For communication users can use diverse channels, see **LINK SHOULD BE ADDED**.
 
 -----------
 # Consensus Building <a name="consensus_building"></a>
 ### CS10
-```The project maintains a public list of its contributors who have decision power -- the project's PMC (Project Management Committee) consists of those contributors.```
-
+```The project maintains a public list of its contributors who have decision power - the project's PMC (Project Management Committee) consists of those contributors.```
 
 **Yes.** See [project status](https://incubator.apache.org/projects/datalab.html).
 
@@ -211,7 +210,7 @@ All open items are updated with the latest status.
 ### IN10
 ```The project is independent from any corporate or organizational influence.```
 
-**Yes.*** Our project has committers and contributors from EPAM Systems, Newfire Global Partners, Grid Dynamics, OFM Cap, and other researchers and engineers.
+**Yes.** Our project has committers and contributors from EPAM Systems, Newfire Global Partners, Grid Dynamics, OFM Cap, and other researchers and engineers.
 
 ### IN20
 ```Contributors act as themselves as opposed to representatives of a corporation or organization.```
