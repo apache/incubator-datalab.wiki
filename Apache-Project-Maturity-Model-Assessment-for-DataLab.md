@@ -1,5 +1,7 @@
 ## Overview
 
+## Status of this document
+All open items are updated with the latest status.
 
 This is an assessment of the DataLab podling’s maturity, meant to help inform the decision (of the mentors, community, Incubator PMC and ASF Board of Directors) to graduate it as a top-level Apache project.
 
@@ -22,6 +24,10 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 [Quality](#quality)
 
 [Community](#community)
+
+[Consensus Building](#consensus_building)
+
+[Independence](#independence)
 
 -----------
 # Code <a name="code"></a>
@@ -169,7 +175,43 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 
 **Yes.** See ^
 
-CO60
-The community operates based on consensus of its members (see CS10) who have decision power. Dictators, benevolent or not, are not welcome in Apache projects.
-CO70
-The project strives to answer user questions in a timely manner.
+### CO60
+```The community operates based on consensus of its members (see CS10) who have decision power. Dictators, benevolent or not, are not welcome in Apache projects.```
+
+**Yes.** We've worked to build consensus.
+
+### CO70
+```The project strives to answer user questions in a timely manner.```
+
+**Yes.** in general we answer as soon as possible. For communication users use diverse channels, see ^
+
+-----------
+# Consensus Building <a name="consensus_building"></a>
+### CS10
+```The project maintains a public list of its contributors who have decision power -- the project's PMC (Project Management Committee) consists of those contributors.```
+
+
+**Yes.** See [project status](https://incubator.apache.org/projects/datalab.html).
+
+### CS20
+```Decisions are made by consensus among PMC members and are documented on the project's main communications channel. Community opinions are taken into account but the PMC has the final word if needed.```
+
+**Yes.** Major project decisions have been documented via our [dev@datalab.apache.org](https://lists.apache.org/list.html?dev@datalab.apache.org) mail list.
+
+### CS30
+```Documented voting rules are used to build consensus when discussion is not sufficient.```
+
+**Yes.** We use the standard ASF voting rules. Voting rules are clearly stated before the voting starts for each individual vote.
+
+### CS40
+```In Apache projects, vetoes are only valid for code commits and are justified by a technical explanation, as per the Apache voting rules defined in CS30.```
+
+ **Yes.** We have had "-1" votes from  Mentor and IPMC members on a code release. The issues were fixed and resubmitted. We support this policy.
+
+### CS50
+```All "important" discussions happen asynchronously in written form on the project's main communications channel. Offline, face-to-face or private discussions that affect the project are also documented on that channel.```
+
+**Yes.** We have made important decisions on the project mailing lists. Minor decisions may occasionally happen during code reviews, which are also asynchronous and in written form. 
+
+-----------
+# Independence <a name="independence"></a>
