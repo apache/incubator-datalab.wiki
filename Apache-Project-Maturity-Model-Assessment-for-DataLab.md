@@ -17,6 +17,12 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 
 [Licenses and Copyright](#Licenses_and_copyright)
 
+[Releases](#releases)
+
+[Quality](#quality)
+
+[Community](#community)
+
 -----------
 # Code <a name="code"></a>
 ### CD10
@@ -27,12 +33,12 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### CD20
 ```The project's code is easily discoverable and publicly accessible.```
 
-**Yes**. View [Download](https://datalab.incubator.apache.org/#) in our [website](https://datalab.incubator.apache.org). On top of that available in [GitHub](https://github.com/apache?q=datalab&type=&language=).
+**Yes**. View [download](https://datalab.incubator.apache.org/#) in our [website](https://datalab.incubator.apache.org). On top of that available in [GitHub](https://github.com/apache?q=datalab&type=&language=).
 
 ### CD30
 ```The code can be built in a reproducible way using widely available standard tools.```
 
-**Yes.** Building instructions can be found in the [ReadMe](https://github.com/apache/incubator-datalab/blob/master/README.md) in GitHub.
+**Yes.** Building instructions can be found in the [readme](https://github.com/apache/incubator-datalab/blob/master/README.md) in GitHub.
 
 ### CD40
 ```The full history of the project's code is available via a source code control system, in a way that allows any released version to be recreated.```
@@ -49,6 +55,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 * The project uses the git repository, managed by Apache Infra, ensuring provenance of each line of code to a committer.
 * Third party contributions are accepted in accordance with the Apache Third-Party Licensing Policy only.
 
+----------------------------------
 ## Licenses and Copyright <a name="Licenses and Copyright"></a>
 ### LC10
 ```The code is released under the Apache License, version 2.0.```
@@ -79,4 +86,61 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 * All files in the source repository have appropriate headers.
 * Software Grant Agreements for the initial donations and Corporate CLAs have been filed.
 
-# Licenses and Copyright <a name="Licenses_and_copyright"></a>
+----------------------------------
+## Releases <a name="releases"></a>
+### RE10
+```Releases consist of source code, distributed using standard and open archive formats that are expected to stay readable in the long term.```
+
+**Yes.** [Source releases](https://dist.apache.org/repos/dist/dev/incubator/datalab/) are distributed via [Apache Download Mirrors](http://ws.apache.org/mirrors.cgi) and linked from the website [download](https://datalab.incubator.apache.org/#) page.
+
+### RE20
+```Releases are approved by the project's PMC (see CS10), in order to make them an act of the Foundation.```
+
+**Yes.*** All incubating releases have been approved by the DataSketches community, PPMC, and the IPMC, all with at least 3 IPMC votes.
+
+### RE30
+```Releases are signed and/or distributed along with digests that can be reliably used to validate the downloaded archives.```
+
+**Yes.** All releases are signed, and [key file](https://dist.apache.org/repos/dist/release/incubator/datalab/KEYS) are provided on [dist.apache.org](https://dist.apache.org/repos/dist/).
+
+### RE40
+```Convenience binaries can be distributed alongside source code but they are not Apache Releases -- they are just a convenience provided with no guarantee.```
+
+***Yes.*** Convenience binaries are distributed via GitHub Repository and via [dist.apache.org](https://dist.apache.org/repos/dist) at the same time. 
+
+### RE50
+```The release process is documented and repeatable to the extent that someone new to the project is able to independently generate the complete set of artifacts required for a release.```
+
+**Yes.*** 
+* All GitHub users have access to [detailed release script](https://github.com/apache/incubator-datalab/blob/master/README.md).
+* As of December 1, 2020, we have successfully completed 4 Apache releases since the start of our incubation.
+
+----------------------------------
+## Quality <a name="quality"></a>
+### QU10
+```The project is open and honest about the quality of its code. Various levels of quality and maturity for various modules are natural and acceptable as long as they are clearly communicated.```
+
+**Yes.** The project records all bugs in the [Jira tickets](https://issues.apache.org/jira/issues/?jql=project%20%3D%20DATALAB).
+
+### QU20
+```The project puts a very high priority on producing secure software.```
+
+**Yes.*** Security issues are treated with the highest priority, according to the CVE/Security Advisory procedure.
+
+### QU30
+```The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them.```
+
+**Yes.**
+
+### QU40
+```The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features.```
+
+**Yes.** We aim do not to make backward incompatible changes within a given major version. For incompatible changes in two major versions, clear documentation states the changes and how to immigrate to new versions. 
+
+### QU50
+111The project strives to respond to documented bug reports in a timely manner.```
+
+**Yes.** We respond ASAP to issue reports. So as a result we've received superb feedback from our users concerning our fast reply.
+
+----------------------------------
+## Community <a name="community"></a>
