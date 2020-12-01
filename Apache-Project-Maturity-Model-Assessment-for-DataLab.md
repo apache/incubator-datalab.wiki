@@ -74,7 +74,7 @@ All open items are updated with the latest status.
 **Yes.** All mandatory dependencies are available as open source software.
 
 ### LC40
-```Committers are bound by an Individual Contributor Agreement the ["Apache ICLA"](http://apache.org/licenses/icla.pdf) that defines which code they are allowed to commit and how they need to identify code that is not their own.```
+```Committers are bound by an Individual Contributor Agreement (the ["Apache ICLA"](http://apache.org/licenses/icla.pdf)) that defines which code they are allowed to commit and how they need to identify code that is not their own.```
 
 **Yes.** The project uses a repository managed by Apache (GitHub). So write access requires an Apache account, which requires an ICLA on file.
 
