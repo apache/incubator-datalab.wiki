@@ -33,7 +33,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### CD20
 ```The project's code is easily discoverable and publicly accessible.```
 
-**Yes**. View [download](https://datalab.incubator.apache.org/#) in our [website](https://datalab.incubator.apache.org). On top of that available in [GitHub](https://github.com/apache?q=datalab&type=&language=).
+**Yes**. Visit [download](https://datalab.incubator.apache.org/#) in our [website](https://datalab.incubator.apache.org). On top of that available in [GitHub](https://github.com/apache?q=datalab&type=&language=).
 
 ### CD30
 ```The code can be built in a reproducible way using widely available standard tools.```
@@ -61,7 +61,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ```The code is released under the Apache License, version 2.0.```
 
 **Yes.** 
-* View [license](https://github.com/apache/incubator-datalab/blob/master/LICENSE).
+* See [license](https://github.com/apache/incubator-datalab/blob/master/LICENSE).
 * All source code files have license headers.
 
 ### LC20
@@ -130,7 +130,7 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 ### QU30
 ```The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them.```
 
-**Yes.**
+**Yes.** ^
 
 ### QU40
 ```The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features.```
@@ -138,9 +138,38 @@ It is based on the ASF project maturity model at https://community.apache.org/ap
 **Yes.** We aim do not to make backward incompatible changes within a given major version. For incompatible changes in two major versions, clear documentation states the changes and how to immigrate to new versions. 
 
 ### QU50
-111The project strives to respond to documented bug reports in a timely manner.```
+```The project strives to respond to documented bug reports in a timely manner.```
 
 **Yes.** We respond ASAP to issue reports. So as a result we've received superb feedback from our users concerning our fast reply.
 
 ----------------------------------
 ## Community <a name="community"></a>
+### CO10
+```The project has a well-known homepage that points to all the information required to operate according to this maturity model.```
+
+**Yes.** Visit [website](https://datalab.incubator.apache.org).
+
+### CO20
+```The community welcomes contributions from anyone who acts in good faith and in a respectful manner and adds value to the project.```
+
+**Yes.** See ^
+
+### CO30
+```Contributions include not only source code, but also documentation, constructive bug reports, constructive discussions, marketing and generally anything that adds value to the project.```
+
+**Yes.** See ^
+
+### CO40
+```The community strives to be meritocratic and over time aims to give more rights and responsibilities to contributors who add value to the project.```
+
+**Yes.*** Based on meritocracy we've elected 8 committers and 2 PPMC members during incubation.
+
+### CO50
+```The way in which contributors can be granted more rights such as commit access or decision power is clearly documented and is the same for all contributors.```
+
+**Yes.** See ^
+
+CO60
+The community operates based on consensus of its members (see CS10) who have decision power. Dictators, benevolent or not, are not welcome in Apache projects.
+CO70
+The project strives to answer user questions in a timely manner.
