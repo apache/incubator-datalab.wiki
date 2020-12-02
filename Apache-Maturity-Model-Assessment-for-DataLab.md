@@ -129,7 +129,7 @@ All open items are updated with the latest status.
 ### QU30
 ```The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them.```
 
-**Yes.** See **https://datalab.incubator.apache.org/#community**.
+**Yes.** See https://datalab.incubator.apache.org/#community.
 
 ### QU40
 ```The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features.```
@@ -151,12 +151,12 @@ All open items are updated with the latest status.
 ### CO20
 ```The community welcomes contributions from anyone who acts in good faith and in a respectful manner and adds value to the project.```
 
-**Yes.** See **https://datalab.incubator.apache.org/#community**.
+**Yes.** See https://datalab.incubator.apache.org/#community.
 
 ### CO30
 ```Contributions include not only source code, but also documentation, constructive bug reports, constructive discussions, marketing and generally anything that adds value to the project.```
 
-**Yes.** See **https://datalab.incubator.apache.org/#community**.
+**Yes.** See https://datalab.incubator.apache.org/#community.
 
 ### CO40
 ```The community strives to be meritocratic and over time aims to give more rights and responsibilities to contributors who add value to the project.```
@@ -166,7 +166,7 @@ All open items are updated with the latest status.
 ### CO50
 ```The way in which contributors can be granted more rights such as commit access or decision power is clearly documented and is the same for all contributors.```
 
-**Yes.** See **https://datalab.incubator.apache.org/#community**.
+**Yes.** See https://datalab.incubator.apache.org/#community.
 
 ### CO60
 ```The community operates based on consensus of its members (see CS10) who have decision power. Dictators, benevolent or not, are not welcome in Apache projects.```
@@ -176,7 +176,7 @@ All open items are updated with the latest status.
 ### CO70
 ```The project strives to answer user questions in a timely manner.```
 
-**Yes.** In general we answer as soon as possible. For communication users can use diverse channels, see **https://datalab.incubator.apache.org/#community**.
+**Yes.** In general we answer as soon as possible. For communication users can use diverse channels, see https://datalab.incubator.apache.org/#community.
 
 -----------
 # Consensus Building <a name="consensus_building"></a>
