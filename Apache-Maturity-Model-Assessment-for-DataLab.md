@@ -198,7 +198,7 @@ All open items are updated with the latest status.
 ### CS40
 ```In Apache projects, vetoes are only valid for code commits and are justified by a technical explanation, as per the Apache voting rules defined in CS30.```
 
- **Yes.** We have had "-1" votes from  Mentor and IPMC member on a code release. The issues were fixed and resubmitted. We support this policy.
+ **Yes.** We have had "-1" votes from  Mentors and IPMC member on a code release. The issues were fixed and resubmitted. We support this policy.
 
 ### CS50
 ```All "important" discussions happen asynchronously in written form on the project's main communications channel. Offline, face-to-face or private discussions that affect the project are also documented on that channel.```
