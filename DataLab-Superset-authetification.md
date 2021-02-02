@@ -7,7 +7,7 @@ Keycloak server wich plays role of access mangement and identity solotion.
 ## Edge node:
 Datalab Edge node with installed Openresty (based on Nginx) is reverse proxy for Superset notebook.
 Nginx config is located at /etc/openrest/conf.d/proxy.conf
-Reverse proxy setting locateded at /etc/openresty/location/superset.conf
+Reverse proxy setting locateded at /etc/openresty/location/spst.conf
 
 ## Superset node:
 Apache-Superset v1.0.0 installed as pip package for Python3.
