@@ -1,3 +1,7 @@
+
+```diff
+- To be updated
+
 This is proposal of 3 different options for DataLab deployment.
 
 ## 1. Based on Python scripts (current deployment)
