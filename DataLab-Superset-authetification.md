@@ -1,3 +1,5 @@
+```diff
+- Not active/in progress
 # Prerequisites:
 Datalab with created rpoject and Edge node on local endpoint at GCP.
 Superset notebook, based on Ubuntu 20.04 with Python 3.8 instance.
