@@ -1,6 +1,7 @@
-```diff
-- Not active/in progress
+**To be updated**
+
 ### DataLab Feature Mapping
+
 
 | #   |  Features  | AWS [Debian]  |AWS [RedHat]   | Azure [Debian] | Azure [RedHat]  | GCP [Debian]|
 |-----:|----------------------------------------------------------------------------------------------|:-----------:|:----------:|:--------:|:--------:|:---------------:|
